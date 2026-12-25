@@ -19,12 +19,15 @@ B.Tech-M.Tech CSE (Cyber Security) student at Uttar Pradesh State Institute of F
 ## Projects I'm Building
 
 - AI-Based Hand Gesture Computer Control System - controlling cursor actions with hand gestures using computer vision concepts
-- JARVIS AI Voice Assistant - a Python voice assistant using speech recognition and text-to-speech
+- [JARVIS AI Voice Assistant](https://github.com/srivastav-utkarsh26/jarvis-ai-voice-assistant) - a Python voice assistant using speech recognition and text-to-speech
 - Voice Agent and AI Chatbots - conversational agents that answer questions and connect with web APIs
 - Cyber Security and OSINT Learning Lab - hands-on practice with Nmap, Wireshark and Burp Suite
 
 ## Featured Repositories
 
+- [JARVIS AI Voice Assistant](https://github.com/srivastav-utkarsh26/jarvis-ai-voice-assistant) - Python voice assistant with speech recognition, text-to-speech and AI answers
+- [Snake, Water and Gun Game](https://github.com/srivastav-utkarsh26/snake-water-gun-game) - Python game played against the computer
+- [Number Guessing Game](https://github.com/srivastav-utkarsh26/number-guessing-game) - Guess the computer's secret number in Python
 - [GAMES](https://github.com/srivastav-utkarsh26/GAMES) - Easy, simple games built in Python
 - [python-labe](https://github.com/srivastav-utkarsh26/python-labe) - Python lab programs and practice work
 - [pyhton-lab](https://github.com/srivastav-utkarsh26/pyhton-lab) - Python lab exercises and experiments
