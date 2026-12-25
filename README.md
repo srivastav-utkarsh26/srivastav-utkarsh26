@@ -82,8 +82,8 @@ I'm a second-year **B.Tech–M.Tech CSE (Cyber Security)** student at **Uttar Pr
 
 ### 🤖 [JARVIS AI Voice Assistant](https://github.com/srivastav-utkarsh26/jarvis-ai-voice-assistant)
 
-![AI Assistant](https://img.shields.io/badge/AI-VOICE%20ASSISTANT-7C3AED?style=for-the-badge)
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+[![AI Assistant](https://img.shields.io/badge/AI-VOICE%20ASSISTANT-7C3AED?style=for-the-badge)](https://github.com/srivastav-utkarsh26/jarvis-ai-voice-assistant)
+[![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://github.com/srivastav-utkarsh26/jarvis-ai-voice-assistant)
 
 A Python voice assistant that listens to spoken commands, answers questions using an AI model through OpenRouter, speaks the answers aloud, opens websites, searches Google, and tells the current time and date. It also has a text mode for typing commands.
 
@@ -105,7 +105,7 @@ A Python game played against the computer. Choose the number of rounds, pick Sna
 
 ### 🔢 [Number Guessing Game](https://github.com/srivastav-utkarsh26/number-guessing-game)
 
-![Python Game](https://img.shields.io/badge/PYTHON-GAME-7C3AED?style=for-the-badge)
+[![Python Game](https://img.shields.io/badge/PYTHON-GAME-7C3AED?style=for-the-badge)](https://github.com/srivastav-utkarsh26/number-guessing-game)
 
 The computer picks a secret number between 1 and 100. Guess it with higher/lower hints and see how many guesses you took.
 
