@@ -99,7 +99,7 @@ A Python voice assistant that listens to spoken commands, answers questions usin
 
 ### 🐍 [Snake, Water and Gun Game](https://github.com/srivastav-utkarsh26/snake-water-gun-game)
 
-![Python Game](https://img.shields.io/badge/PYTHON-GAME-0891B2?style=for-the-badge)
+[![Python Game](https://img.shields.io/badge/PYTHON-GAME-0891B2?style=for-the-badge)](https://github.com/srivastav-utkarsh26/snake-water-gun-game)
 
 A Python game played against the computer. Choose the number of rounds, pick Snake, Water or Gun each round, track the score, and see the final result.
 
