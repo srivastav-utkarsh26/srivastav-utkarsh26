@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Utkarsh Srivastav
 
-<!--
-**srivastav-utkarsh26/srivastav-utkarsh26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Python developer building games, AI projects and practical lab work. Exploring cyber security and learning by building.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building projects in Python — games, lab programs and AI experiments
+- Interested in cyber security: personal security, SOC, VAPT and secure systems
+- Learning in public: every project here is a step forward
+
+## Tech Stack
+
+- Languages: Python
+- Tools: Git, GitHub
+- Interests: Artificial Intelligence, Cyber Security
+
+## Featured Projects
+
+- [GAMES](https://github.com/srivastav-utkarsh26/GAMES) — Easy, simple games built in Python
+- [python-labe](https://github.com/srivastav-utkarsh26/python-labe) — Python lab programs and practice work
+- [pyhton-lab](https://github.com/srivastav-utkarsh26/pyhton-lab) — Python lab exercises and experiments
+
+## GitHub Stats
+
+![Utkarsh's GitHub stats](https://github-readme-stats.vercel.app/api?username=srivastav-utkarsh26&show_icons=true&theme=default)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=srivastav-utkarsh26&layout=compact&theme=default)
+
+---
+
+Thanks for visiting my profile.
